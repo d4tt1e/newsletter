@@ -1,0 +1,1104 @@
+<!doctype html>
+<!--
+================================================================================
+  NEWSLETTER TEMPLATE
+================================================================================
+
+  HOW TO USE FOR A NEW ISSUE
+  1. Change the <title> and the preheader text (hidden preview line in the
+  inbox).
+  2. In the HEADER, update the newsletter title and the issue date.
+  3. Replace the HERO image.
+  4. Edit, copy or delete the SECTIONS. Each section starts and ends with a
+     clearly marked comment. Copy a whole section to add another one.
+  5. Sections should alternate: WHITE -> GRAY -> WHITE -> GRAY ...
+  6. Update the FOOTER text if needed.
+
+  BUILDING BLOCKS (copy them between sections as you like)
+  - Section title + text
+  - Photo with caption box ("Familie Steinbock")
+  - Large photo (full width inside a section)
+  - Two photos side by side
+  - Text + photo side by side
+
+  IMAGE SIZES (the "width" attribute and the width in "style" must match)
+  - Hero image .................. 600 px
+  - Large photo in a section .... 528 px
+  - Two photos side by side ..... 259 px each
+  - Photo with caption box ...... 300 px
+  - Photo next to text .......... 250 px
+  Upload images at double size (e.g. 1200 px) so they look sharp on phones.
+  Always fill in the "alt" text (shown if images are blocked).
+
+  COLORS
+  - Navy (titles, footer) ....... #20304A
+  - Gray (alternating sections) . #D6DCE8
+  - Page background ............. #F2F4F8
+  - Body text ................... #333D4D
+  - Small / muted text .......... #6A7890
+
+  FONTS
+  - Titles and body text: Georgia (serif)
+  - Small text (date, footer):   Arial (sans-serif)
+
+  NOTE: Email programs ignore most modern CSS. That is why this template uses
+  tables and inline styles. Keep that structure when editing.
+
+  IMAGES IN THIS ISSUE: the src attributes point to the local "img/" folder so
+  the file can be previewed in a browser. Before sending, upload the photos and
+  replace the relative paths with the hosted URLs.
+================================================================================
+-->
+<html lang="de" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="color-scheme" content="light only" />
+
+    <!-- ✏️ Title of the email (shown in browser tab / some mail apps) -->
+    <title>Bouldern und Bohren – November 2026</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      img {
+        -ms-interpolation-mode: bicubic;
+      }
+      a {
+        color: inherit;
+      }
+
+      /* Mobile: columns stack on top of each other, images become full width */
+      @media only screen and (max-width: 620px) {
+        .wrap {
+          width: 100% !important;
+        }
+        .stack {
+          display: block !important;
+          width: 100% !important;
+          box-sizing: border-box;
+        }
+        .fluid {
+          width: 100% !important;
+        }
+        .pad {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        .gap {
+          display: block !important;
+          width: 100% !important;
+          height: 10px !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body style="margin: 0; padding: 0; background: #f2f4f8">
+    <!-- ✏️ PREHEADER: preview text shown in the inbox next to the subject -->
+    <div style="display: none; max-height: 0; overflow: hidden; opacity: 0">
+      Bouldern in Prilep, ein Ausflug nach Skopje und unsere erste Mehrseillänge
+      in Tirana.
+    </div>
+
+    <!-- Page background -->
+    <table
+      role="presentation"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="background: #f2f4f8"
+    >
+      <tr>
+        <td align="center" style="padding: 24px 0">
+          <!-- Newsletter container (600 px wide) -->
+          <table
+            role="presentation"
+            class="wrap"
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="width: 600px; max-width: 600px; background: #ffffff"
+          >
+            <!-- ===================================================== -->
+            <!-- HEADER                                                -->
+            <!-- ===================================================== -->
+            <tr>
+              <td
+                class="pad"
+                style="
+                  padding: 32px 36px 24px;
+                  border-bottom: 1px solid #d6dce8;
+                "
+              >
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                >
+                  <tr>
+                    <!-- ✏️ Newsletter title -->
+                    <td
+                      class="stack"
+                      style="
+                        font-family:
+                          Georgia, &quot;Times New Roman&quot;, serif;
+                        font-size: 28px;
+                        font-weight: bold;
+                        color: #20304a;
+                      "
+                    >
+                      Bouldern und Bohren
+                    </td>
+                    <!-- ✏️ Issue date -->
+                    <td
+                      class="stack"
+                      align="right"
+                      style="
+                        font-family: Arial, Helvetica, sans-serif;
+                        font-size: 13px;
+                        color: #6a7890;
+                      "
+                    >
+                      November 26
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <!-- END HEADER -->
+
+            <!-- ===================================================== -->
+            <!-- HERO IMAGE (600 px)                                   -->
+            <!-- ===================================================== -->
+            <tr>
+              <td>
+                <img
+                  src="img/Prilep_1.JPG"
+                  width="600"
+                  alt="Das Bouldergebiet bei Prilep"
+                  class="fluid"
+                  style="
+                    display: block;
+                    width: 600px;
+                    max-width: 100%;
+                    height: auto;
+                    border: 0;
+                    outline: 0;
+                  "
+                />
+              </td>
+            </tr>
+            <!-- END HERO IMAGE -->
+
+            <!-- ===================================================== -->
+            <!-- SECTION 1 — WHITE                            -->
+            <!-- ===================================================== -->
+            <tr>
+              <td style="background: #ffffff">
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                >
+                  <!-- BLOCK: Section title + text -->
+                  <tr>
+                    <td class="pad" style="padding: 40px 36px 24px">
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 34px;
+                          line-height: 1.15;
+                          font-weight: bold;
+                          color: #20304a;
+                          letter-spacing: -0.5px;
+                        "
+                      >
+                        Prilep
+                      </div>
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                          padding-top: 14px;
+                        "
+                      >
+                        Die Tage rund um Tirana sind im Flug vergangen und trotz
+                        aller Liebe zum Sportklettern freuen wir uns auf eine
+                        kleine Pause. Den November widmen wir darum ganz dem
+                        Bouldern. Wir freuen uns schon, seit wir losgefahren
+                        sind, auf Prilep und die skurrilen Blockformationen und
+                        die unendliche Zahl an Boulderproblemen.
+                      </div>
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                          padding-top: 14px;
+                        "
+                      >
+                        Von Tirana fahren wir also Richtung Nordmazedonien. Wir
+                        kommen am Ohridsee vorbei, mit malerischen kleinen
+                        Dörfern mit unzähligen Fischrestaurants. Prilep bietet
+                        ein etwas anderes Bild als die Dörfer rund um Ohrid. Die
+                        kalten Hochhausbauten und die lahmgelegte Fabrik am
+                        Stadtrand erinnern einen mehr an die Sowjetunion als an
+                        ein Boulderparadies.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Photo row, equal height (259 + 259 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 0px 36px 0px">
+                      <table
+                        role="presentation"
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td class="stack" width="259" valign="top">
+                            <img
+                              src="img/Prilep_2.JPG"
+                              width="259"
+                              alt="Bouldern in Prilep"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 259px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Blockfeld über der Stadt.
+                            </div>
+                          </td>
+                          <td
+                            class="gap"
+                            width="10"
+                            style="width: 10px; font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <td class="stack" width="259" valign="top">
+                            <img
+                              src="img/Prilep_7.JPG"
+                              width="259"
+                              alt="Bouldern in Prilep"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 259px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Eines der vielen Tabakfelder.
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Section text -->
+                  <tr>
+                    <td class="pad" style="padding: 32px 36px 24px">
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                        "
+                      >
+                        Das Städtchen bietet viele Gegensätze; so gibt es ein
+                        veganes Restaurant und gleichzeitig ziehen Pferde alte
+                        Holzwagen hinter sich her. Berge mit Abfall und dahinter
+                        einsame Natur, wo man ausser einem Schäfer mit seiner
+                        Herde niemanden antrifft. Wir fahren an vielen
+                        Tabakfeldern vorbei und lernen, dass Prilep ein grosses
+                        Anbaugebiet für orientalischen Tabak ist.
+                      </div>
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                          padding-top: 14px;
+                        "
+                      >
+                        Da wir fast immer komplett alleine im Bouldergebiet
+                        sind, freuen wir uns jeden Morgen pünktlich um 9 Uhr und
+                        abends um 16:00 Uhr (ja, das ist schon Abend, es wird
+                        bereits um 16:00 Uhr dunkel) auf den netten Schäfer.
+                        Leider verstehen wir ihn schlecht, doch mit der Zeit
+                        begreifen wir, dass er sich von uns Schnaps wünscht. Wir
+                        füllen ihm seine kleine Glasflasche mit unserem übrigen
+                        Wein vom Risotto, kaufen in Prilep etwas Raki und
+                        stossen beim nächsten Mal mit ihm an.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Photo row, equal height (186 + 332 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 0px 36px 0px">
+                      <table
+                        role="presentation"
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td class="stack" width="186" valign="top">
+                            <img
+                              src="img/Prilep_4.JPG"
+                              width="186"
+                              alt="Bouldern in Prilep"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 186px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Flo oben auf dem „Heart-Boulder“ (Wer findet das
+                              Herz?)
+                            </div>
+                          </td>
+                          <td
+                            class="gap"
+                            width="10"
+                            style="width: 10px; font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <td class="stack" width="332" valign="top">
+                            <img
+                              src="img/Prilep_5.JPG"
+                              width="332"
+                              alt="Bouldern in Prilep"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 332px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Sara weiter unten am selben Block.
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Section text -->
+                  <tr>
+                    <td class="pad" style="padding: 32px 36px 24px">
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                        "
+                      >
+                        Die Felsblöcke faszinieren uns schon am ersten Tag und
+                        wir parken unser Auto direkt im Gebiet Kamena Baba, dem
+                        Hauptsektor des Bouldergebietes. Nach ein paar Tagen
+                        wird es uns zu kalt und der angesagte Regen motiviert
+                        uns, ein kleines Studio in der Stadt zu mieten. Hurra:
+                        Nach gut zwei Monaten auf 2.5 Quadratmetern geniessen
+                        wir warmes Wasser, ein grosses Bett und eine Heizung!
+                        Mit diesem Luxus, den wir uns hier gönnen, lässt es sich
+                        gleich noch etwas entspannter bouldern. Die meiste Zeit
+                        des letzten Monats sind wir für Stunden dick in
+                        Daunenjacken gehüllt unter einem Fels gehockt, um dann
+                        ein bis zwei sehr schwere Züge zu versuchen. Daher gibt
+                        es aus Prilep nicht viel mehr, was wir euch erzählen
+                        können. Wir hatten auf jeden Fall eine sehr sehr tolle
+                        Zeit! Wer ein Video mit weiteren Eindrücken schauen
+                        möchte, kann
+                        <a
+                          href="https://youtu.be/6MzDSpJH1XY"
+                          target="_blank"
+                          style="
+                            color: #20304a;
+                            font-weight: bold;
+                            text-decoration: underline;
+                          "
+                          >hier klicken</a
+                        >.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Photo row, equal height (332 + 186 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 0px 36px 0px">
+                      <table
+                        role="presentation"
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td class="stack" width="332" valign="top">
+                            <img
+                              src="img/Prilep_3.JPG"
+                              width="332"
+                              alt="Bouldern in Prilep"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 332px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Der Schäfer mit seiner Herde.
+                            </div>
+                          </td>
+                          <td
+                            class="gap"
+                            width="10"
+                            style="width: 10px; font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <td class="stack" width="186" valign="top">
+                            <img
+                              src="img/Prilep_6.JPG"
+                              width="186"
+                              alt="Bouldern in Prilep"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 186px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            ></div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Large photo (528 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 10px 36px 0px">
+                      <img
+                        src="img/Prilep_8.JPG"
+                        width="528"
+                        alt="Bouldern in Prilep"
+                        class="fluid"
+                        style="
+                          display: block;
+                          width: 528px;
+                          max-width: 100%;
+                          height: auto;
+                          border: 0;
+                          outline: 0;
+                        "
+                      />
+                      <div
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 12px;
+                          line-height: 1.45;
+                          color: #6a7890;
+                          padding: 6px 2px 0;
+                        "
+                      >
+                        Der „Alien-Block“.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Section text -->
+                  <tr>
+                    <td class="pad" style="padding: 32px 36px 24px">
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                        "
+                      >
+                        Für eine kleine Auszeit besuchen wir die Hauptstadt
+                        Skopje. Wir sind uns sicher, dass die Anzahl an Statuen,
+                        pro Kopf gerechnet, höher ist als in jeder anderen
+                        Stadt. In Skopje gibt es sogar eine kleine Kletterhalle,
+                        wo wir unsere Magnesiumreserven auffüllen und etwas mit
+                        dem Besitzer über die Kletterei in Nordmazedonien
+                        sprechen. Nördlich der Stadt wärmen wir uns nach den
+                        kalten Tagen in Prilep an einer heissen Quelle auf, wie
+                        es bereits die Römer an jenem Ort gemacht haben. Es
+                        hätte ein tolles Bild gegeben, wie wir zwei mit den vier
+                        Rentnern in Unterhosen in der Höhle das heisse Wasser
+                        genossen haben.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Large photo (528 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 0px 36px 0px">
+                      <img
+                        src="img/Prilep_9.JPG"
+                        width="528"
+                        alt="Unterwegs in Nordmazedonien"
+                        class="fluid"
+                        style="
+                          display: block;
+                          width: 528px;
+                          max-width: 100%;
+                          height: auto;
+                          border: 0;
+                          outline: 0;
+                        "
+                      />
+                      <div
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 12px;
+                          line-height: 1.45;
+                          color: #6a7890;
+                          padding: 6px 2px 0;
+                        "
+                      >
+                        „Alien-Block“ beim Eindunkeln.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Photo row, equal height (186 + 332 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 10px 36px 40px">
+                      <table
+                        role="presentation"
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td class="stack" width="186" valign="top">
+                            <img
+                              src="img/Prilep_11.JPG"
+                              width="186"
+                              alt="Unterwegs in Nordmazedonien"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 186px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Eingang zur heissen Quelle.
+                            </div>
+                          </td>
+                          <td
+                            class="gap"
+                            width="10"
+                            style="width: 10px; font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <td class="stack" width="332" valign="top">
+                            <img
+                              src="img/Prilep_10.JPG"
+                              width="332"
+                              alt="Unterwegs in Nordmazedonien"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 332px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            ></div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <!-- END SECTION 1 -->
+
+            <!-- ===================================================== -->
+            <!-- SECTION 2 — GRAY                             -->
+            <!-- ===================================================== -->
+            <tr>
+              <td style="background: #d6dce8">
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                >
+                  <!-- BLOCK: Section title + text -->
+                  <tr>
+                    <td class="pad" style="padding: 40px 36px 24px">
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 34px;
+                          line-height: 1.15;
+                          font-weight: bold;
+                          color: #20304a;
+                          letter-spacing: -0.5px;
+                        "
+                      >
+                        Polyphemos
+                      </div>
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                          padding-top: 14px;
+                        "
+                      >
+                        Kurz vor Monatsende gehen wir zurück nach Tirana, denn
+                        wir haben beim Klettern in Krrabë eine noch unberührte
+                        Felswand gesehen, in welcher wir Potenzial für eine
+                        tolle Mehrseillängenroute vermuten. Nach Rücksprache mit
+                        den Locals steht unserem Vorhaben nichts mehr im Weg und
+                        wir erschliessen gemeinsam unsere erste Klettertour
+                        „Ground-Up“.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Large photo (528 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 0px 36px 0px">
+                      <img
+                        src="img/MSL_1.JPG"
+                        width="528"
+                        alt="Mehrseillänge in Krrabë bei Tirana"
+                        class="fluid"
+                        style="
+                          display: block;
+                          width: 528px;
+                          max-width: 100%;
+                          height: auto;
+                          border: 0;
+                          outline: 0;
+                        "
+                      />
+                      <div
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 12px;
+                          line-height: 1.45;
+                          color: #6a7890;
+                          padding: 6px 2px 0;
+                        "
+                      >
+                        Erste Seillänge unserer Tour.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Photo row, equal height (259 + 259 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 10px 36px 0px">
+                      <table
+                        role="presentation"
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td class="stack" width="259" valign="top">
+                            <img
+                              src="img/MSL_2.jpg"
+                              width="259"
+                              alt="Mehrseillänge in Krrabë bei Tirana"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 259px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Die letzte Seillänge.
+                            </div>
+                          </td>
+                          <td
+                            class="gap"
+                            width="10"
+                            style="width: 10px; font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <td class="stack" width="259" valign="top">
+                            <img
+                              src="img/MSL_6.png"
+                              width="259"
+                              alt="Mehrseillänge in Krrabë bei Tirana"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 259px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Topo der „Polyphemos“.
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Section text -->
+                  <tr>
+                    <td class="pad" style="padding: 32px 36px 24px">
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                        "
+                      >
+                        Das bedeutet, wir starten am Fuss der Wand, klettern in
+                        unbekanntem Gelände einige Meter nach oben, bis wir uns
+                        an einem Cliff (kleiner Metallhaken) an eine
+                        Felsstruktur hängen und einen Bohrhaken setzen können.
+                        So arbeiten wir uns Meter für Meter und Haken für Haken
+                        die rund 120m hohe Wand hoch.
+                      </div>
+                      <div
+                        style="
+                          font-family:
+                            Georgia, &quot;Times New Roman&quot;, serif;
+                          font-size: 17px;
+                          line-height: 1.65;
+                          color: #333d4d;
+                          padding-top: 14px;
+                        "
+                      >
+                        Nach drei Tagen Arbeit haben wir die Route „Polyphemos“
+                        erfolgreich fertiggestellt. Wenn auch nur vier
+                        Seillängen lang, bietet sie sehr tolle Kletterei.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Large photo (528 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 0px 36px 0px">
+                      <img
+                        src="img/MSL_3.JPG"
+                        width="528"
+                        alt="Mehrseillänge in Krrabë bei Tirana"
+                        class="fluid"
+                        style="
+                          display: block;
+                          width: 528px;
+                          max-width: 100%;
+                          height: auto;
+                          border: 0;
+                          outline: 0;
+                        "
+                      />
+                      <div
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 12px;
+                          line-height: 1.45;
+                          color: #6a7890;
+                          padding: 6px 2px 0;
+                        "
+                      >
+                        Die ganze Wand im Überblick. Unsere Route ist die
+                        allererste, welche durch die Wand führt.
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- BLOCK: Photo row, equal height (259 + 259 px) -->
+                  <tr>
+                    <td class="pad" style="padding: 10px 36px 40px">
+                      <table
+                        role="presentation"
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td class="stack" width="259" valign="top">
+                            <img
+                              src="img/MSL_4.jpg"
+                              width="259"
+                              alt="Mehrseillänge in Krrabë bei Tirana"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 259px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Flo beim Einbohren der zweiten Seillänge.
+                            </div>
+                          </td>
+                          <td
+                            class="gap"
+                            width="10"
+                            style="width: 10px; font-size: 0; line-height: 0"
+                          >
+                            &nbsp;
+                          </td>
+                          <td class="stack" width="259" valign="top">
+                            <img
+                              src="img/MSL_5.jpg"
+                              width="259"
+                              alt="Mehrseillänge in Krrabë bei Tirana"
+                              class="fluid"
+                              style="
+                                display: block;
+                                width: 259px;
+                                max-width: 100%;
+                                height: auto;
+                                border: 0;
+                                outline: 0;
+                              "
+                            />
+                            <div
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 12px;
+                                line-height: 1.45;
+                                color: #6a7890;
+                                padding: 6px 2px 0;
+                              "
+                            >
+                              Während der wenigen Sonnenstunden.
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <!-- END SECTION 2 -->
+
+            <!-- ===================================================== -->
+            <!-- FOOTER — NAVY                                         -->
+            <!-- ===================================================== -->
+            <tr>
+              <td
+                class="pad"
+                style="
+                  background: #20304a;
+                  padding: 32px 36px;
+                  font-family: Arial, Helvetica, sans-serif;
+                  font-size: 15px;
+                  line-height: 1.6;
+                  color: #ffffff;
+                "
+              >
+                <div
+                  style="
+                    font-family: Georgia, &quot;Times New Roman&quot;, serif;
+                    font-size: 20px;
+                    font-weight: bold;
+                    padding-bottom: 6px;
+                    text-align: center;
+                  "
+                >
+                  Bis zum nächsten Mal
+                </div>
+                <!-- ✏️ Update the month of the next issue -->
+                <div style="text-align: center">
+                  Die nächste Ausgabe kommt Anfang Januar. Wer mitlesen möchte:
+                  <a
+                    href="https://forms.gle/qRsbUFG2aygkXx288"
+                    style="
+                      color: #ffffff;
+                      font-weight: bold;
+                      text-decoration: underline;
+                    "
+                    >E-Mail-Adresse eintragen</a
+                  >
+                </div>
+                <div style="text-align: center; padding-top: 14px">
+                  Falls ihr diese E-Mails nicht mehr erhalten wollt, könnt ihr
+                  <a
+                    href="https://youtu.be/dQw4w9WgXcQ?t=43"
+                    style="
+                      color: #ffffff;
+                      font-weight: bold;
+                      text-decoration: underline;
+                    "
+                    >hier abbestellen</a
+                  >.
+                </div>
+              </td>
+            </tr>
+            <!-- END FOOTER -->
+          </table>
+          <!-- End newsletter container -->
+        </td>
+      </tr>
+    </table>
+    <!-- End page background -->
+  </body>
+</html>
